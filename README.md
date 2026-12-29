@@ -1,6 +1,6 @@
 # 👋 ¡Hola! Soy Dilan Avil Fuentes
 
-<h3 align="center">Ingeniero de Sistemas | Líder de Calificación Educativa | Desarrollador de Software 🇨🇴</h3>
+<h3 align="center">Ingeniero de Sistemas | Líder de Calificación Educativa | Desarrollador de Software</h3>
 
 
 
