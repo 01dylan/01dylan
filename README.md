@@ -8,7 +8,7 @@
 
 ### 🚀 Sobre mí
 
-- 🎓 Ingeniero de Sistemas.
+- 🎓 Ingeniero de Sistemas | Realizando una Especialización en Analítica de Datos  
 - 💼 Actualmente trabajo en **Corporación Educativa Saber Más**.
 - 📊 Me desempeño como **Líder de Calificación Educativa**.
 - 🌎 Ubicado en La Guajira, Colombia.
