@@ -1,4 +1,4 @@
-# 👋 ¡Hola! Soy Dilan Avil Fuentes
+# 👋 ¡Hola! Soy Dilan Avila Fuentes
 
 <h3 align="center">Ingeniero de Sistemas | Líder de Calificación Educativa | Desarrollador de Software</h3>
 
